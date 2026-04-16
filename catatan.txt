@@ -1,0 +1,6 @@
+ADMIN_USERNAME	Admin login username
+ADMIN_PASSWORD	Admin login password (strong, 20+ chars)
+JWT_SECRET	Random 32+ char string for JWT signing
+PAY101_API_KEY	Your 101Pay live API key (rotate it!)
+PAY101_PROJECT_ID	Your 101Pay project ID
+PAY101_CALLBACK_KEY	Your 101Pay webhook signing key

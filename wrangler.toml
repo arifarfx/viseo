@@ -1,0 +1,26 @@
+name = "viseoluxury"
+compatibility_date = "2024-03-04"
+pages_build_output_dir = "./dist"
+
+# NODEJS COMPABILITY
+compatibility_flags = [ "nodejs_compat" ]
+
+# [BACA] Binding untuk Cloudflare KV (Smart Caching)
+# Gunakan command: npx wrangler kv:namespace create "CACHE_KV"
+[[kv_namespaces]]
+binding = "CACHE_KV"
+id = "3bf83fc79b1a4ee88af7095c46ca2042"
+
+# [BACA] Binding untuk Cloudflare D1 (Database SQL)
+# Gunakan command: npx wrangler d1 create premium-store-db
+[[d1_databases]]
+binding = "DB"
+database_name = "viseo"
+database_id = "31a04d02-7a25-42be-9ed1-deb55eebe6f6"
+migrations_dir = "d1/migrations"
+
+# [BACA] Binding untuk Cloudflare R2 (Image CDN)
+# Gunakan command: npx wrangler r2 bucket create premium-store-images
+[[r2_buckets]]
+binding = "IMAGE_BUCKET"
+bucket_name = "viseo-store-images"
